@@ -1,5 +1,5 @@
 # Telecom-Customer-Churn-Analysis
-Swe should write a concise yet informative README summarizing the project, key steps, and insights. It should be unique (not generic) and small (maybe < 200 words).
+we should write a concise yet informative README summarizing the project, key steps, and insights. It should be unique (not generic) and small (maybe < 200 words).
 
 First, understand the notebook content: It loads a telecom customer churn dataset, does data cleaning (drops customerID, removes duplicates, handles missing values in TotalCharges), exploratory data analysis with visualizations (count plots, pie charts, distributions, boxplots), and some analysis of categorical and numerical features. It seems to be focused on EDA and data preprocessing. There is no modeling code (no train/test split, model training, evaluation).
 
